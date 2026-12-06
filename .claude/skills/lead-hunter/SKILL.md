@@ -63,8 +63,9 @@ Sort by score. The Auditor works top-down.
 ## Output
 
 1. Append rows to the pipeline (columns from `opd-growth-agency/pipeline-template.csv`):
-   - If a Google Sheet is connected (Zapier `google_sheets_*` tools), append there.
-   - Otherwise append to `opd-growth-agency/pipeline.csv` (create it from the template if missing).
+   - Write to the pipeline Google Sheet described in `playbook.md` §7 (Zapier `google_sheets_*` actions).
+   - If Sheets isn't connected in Zapier yet, append to `opd-growth-agency/pipeline.csv` (create it from the
+     template if missing) and tell Rubail to paste the new rows into the sheet.
    - Set `stage = Qualified`, `lead_id = <STATE>-<CITY3>-<nnn>` (e.g. `BR-PAT-004`), `date_found = today`.
    - Skip any hospital already in the pipeline (match on website or name + city).
 2. Reply with a short summary: how many found, how many disqualified and why (one line each reason), the top 5 by

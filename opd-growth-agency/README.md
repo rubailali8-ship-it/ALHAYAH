@@ -32,7 +32,8 @@ All employees read **`playbook.md`** first: ICP, offer, pricing, voice, complian
    Warm it up for 2–3 weeks: start at 5–10 emails/day, rise to ~30/day. Never send cold email from your main domain.
 2. Replace `[OUTREACH_DOMAIN]`, phone/WhatsApp, and `[BANK / UPI DETAILS]` placeholders in `playbook.md` and the closer skill.
 3. Connect Gmail for the **outreach** account (so drafts land there), Google Calendar, and Google Sheets (via Zapier).
-4. Create the pipeline sheet from `pipeline-template.csv` (or let the Hunter create `pipeline.csv` locally).
+4. ✅ Pipeline Google Sheet created: "OPD Growth System — Pipeline" in your Drive (dropdowns, colour-coded stages,
+   live Scoreboard tab, Guide tab). Connect Google Sheets in Zapier so the employees can write rows to it directly.
 
 ## Weekly rhythm (50 hospitals/week)
 

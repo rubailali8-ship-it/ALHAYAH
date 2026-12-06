@@ -98,7 +98,15 @@ Auditor estimates it, Writer leads with it, Closer replaces the estimate with th
 - **No cold WhatsApp.** WhatsApp only after the prospect replies or shares the number themselves.
 - Nothing is sent without Rubail's approval. Employees create **drafts**, never send.
 
-## 7. Pipeline stages (column `stage` in the sheet)
+## 7. Pipeline (single source of truth)
+
+- **Google Sheet:** "OPD Growth System — Pipeline", file ID `1Gjfz81uOoB4c8uQtOJ-e-lLgLVY_gyZQjjMfrsNyCMs`
+  (tabs: `Pipeline`, `Scoreboard`, `Guide`). Columns match `pipeline-template.csv` exactly.
+- **Writing rows:** use the Zapier Google Sheets actions (`google_sheets_*`) against that file ID once Google Sheets
+  is connected in Zapier. Until then, write to `opd-growth-agency/pipeline.csv` (same columns) and tell Rubail
+  it needs pasting into the sheet. Read the sheet with the Google Drive connector to check for duplicates.
+
+## 7b. Pipeline stages (column `stage`)
 
 `New` → `Qualified` → `Audited` → `Drafted` → `Sent-E1` → `Sent-E2` → `Sent-E3` → `Sent-E4`
 → `Replied` → `Call Booked` → `Proposal Sent` → `Won` / `Lost` / `Nurture` / `Do Not Contact`
